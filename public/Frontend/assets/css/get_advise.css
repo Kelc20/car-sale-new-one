@@ -1,0 +1,410 @@
+/* Header Styles */
+.top-bar {
+  background-color: #2c3e50;
+            
+            color: white;
+            font-size: 0.875rem; /* Smaller font size as seen in the image */
+            padding: 0.5rem 0;
+        }
+        .top-bar .nav-link {
+            color: var(--bs-link-color);
+            padding: 0.25rem 0.5rem;
+            font-weight: 500;
+            text-decoration: none;
+        }
+.navbar {
+  background-color: #00bcd4;
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  color: #000000 !important;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+  color: #fff !important;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: opacity 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  opacity: 0.8;
+}
+
+.dropdown-menu {
+  background-color: #fff;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  margin-top: 10px;
+}
+
+.dropdown-item {
+  padding: 10px 20px;
+  color: #333;
+  transition: background-color 0.3s;
+}
+
+.dropdown-item:hover {
+  background-color: #f8f9fa;
+  color: #00bcd4;
+}
+
+.header-buttons .btn {
+  margin-left: 10px;
+  padding: 8px 20px;
+  font-weight: 500;
+  border-radius: 5px;
+}
+
+.btn-outline-light {
+  border: 2px solid #fff;
+  background: transparent;
+  color: #fff;
+}
+
+.btn-outline-light:hover {
+  background: #fff;
+  color: #00bcd4;
+}
+
+.btn-warning {
+  background-color: #1a2332;
+  border: none;
+  color: #fff;
+}
+
+.btn-warning:hover {
+  background-color: #0d1621;
+}
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, #1e88e5, #42a5f5);
+            background-color: #2196f3;
+        }
+
+        /* Help Card */
+        .help-card {
+            background: linear-gradient(135deg, #ff7043, #ff5722);
+            background-color: #ff6b35;
+        }
+
+        /* Footer */
+        .footer-section {
+            background-color: #082037;
+        }
+
+        /* Form Styling */
+        .form-control:focus {
+            border-color: #2196f3;
+            box-shadow: 0 0 0 0.2rem rgba(33, 150, 243, 0.25);
+        }
+
+        .form-select:focus {
+            border-color: #2196f3;
+            box-shadow: 0 0 0 0.2rem rgba(33, 150, 243, 0.25);
+        }
+
+        /* Button Styling */
+        .btn-primary {
+            background-color: #2196f3;
+            border-color: #2196f3;
+        }
+
+        .btn-primary:hover {
+            background-color: #1976d2;
+            border-color: #1976d2;
+        }
+
+        /* Expert Team Cards */
+        .card {
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Social Icons */
+        .social-icons a {
+            display: inline-block;
+            width: 35px;
+            height: 35px;
+            line-height: 35px;
+            text-align: center;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            transition: background-color 0.3s;
+        }
+
+        .social-icons a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .navbar-nav {
+                margin: 0 !important;
+            }
+
+            .hero-section {
+                padding: 3rem 0 !important;
+            }
+
+            .hero-section h1 {
+                font-size: 2rem !important;
+            }
+        }
+
+        /* Breadcrumb styling */
+        .breadcrumb {
+            background: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .breadcrumb-item + .breadcrumb-item::before {
+            content: ">";
+            color: #6c757d;
+        }
+
+        /* Custom spacing */
+        .navbar {
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Form labels */
+        .form-label {
+            font-weight: 500;
+            color: #495057;
+        }
+
+        /* Expert team member styling */
+        .card-body h6 {
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        /* Help card icons */
+        .help-card i {
+            width: 20px;
+        }
+ 
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+        }
+
+        footer {
+            background-color: #1a2332;
+            color: #ffffff;
+            padding: 40px 20px;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .footer-section h3 {
+            font-size: 18px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .logo-section h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .logo-section p {
+            font-size: 14px;
+            color: #b0b8c1;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .email-subscription {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+        }
+
+        .email-subscription input {
+            flex: 1;
+            min-width: 150px;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            font-size: 14px;
+            background-color: #ffffff;
+            color: #1a2332;
+        }
+
+        .email-subscription input::placeholder {
+            color: #999;
+        }
+
+        .email-subscription button {
+            padding: 10px 25px;
+            background-color: #00bcd4;
+            color: #ffffff;
+            border: none;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .email-subscription button:hover {
+            background-color: #00acc1;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: #ffffff;
+            color: #1a2332;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 20px;
+            transition: background-color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background-color: #00bcd4;
+            color: #ffffff;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-section ul li a {
+            color: #b0b8c1;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section ul li a:hover {
+            color: #00bcd4;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .contact-item-icon {
+            font-size: 18px;
+            margin-top: 2px;
+            color: #00bcd4;
+            min-width: 20px;
+        }
+
+        .contact-item-text {
+            color: #b0b8c1;
+        }
+
+        /* Tablet and larger screens */
+        @media (max-width: 768px) {
+            footer {
+                padding: 30px 15px;
+            }
+
+            .footer-container {
+                gap: 30px;
+            }
+
+            .footer-section {
+                min-width: 200px;
+                flex: 1 1 calc(50% - 15px);
+            }
+
+            .logo-section {
+                flex: 1 1 100%;
+            }
+        }
+
+        /* Mobile screens */
+        @media (max-width: 480px) {
+            footer {
+                padding: 25px 15px;
+            }
+
+            .footer-container {
+                gap: 25px;
+                flex-direction: column;
+            }
+
+            .footer-section {
+                flex: 1 1 100%;
+                min-width: 100%;
+            }
+
+            .footer-section h3 {
+                font-size: 16px;
+                margin-bottom: 15px;
+            }
+
+            .logo-section h2 {
+                font-size: 24px;
+            }
+
+            .email-subscription {
+                flex-direction: column;
+            }
+
+            .email-subscription input,
+            .email-subscription button {
+                width: 100%;
+            }
+
+            .social-links {
+                gap: 15px;
+            }
+
+            .contact-item {
+                font-size: 13px;
+            }
+        }
+        /* Set the widths: Logo = 2/5, Others = 1/5 */
+.logo-section {
+    flex: 2 1 40%; /* 2/5 width */
+}
+
+.footer-section:not(.logo-section) {
+    flex: 1 1 15%; /* 1/5 width each */
+}
+
+/* Optional: ensure minimum widths are respected */
+.footer-section {
+    min-width: 150px; /* adjust as needed */
+}

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Featured Vehicles</title>
+    <style>
+        :root {
+            --primary-color: #ff6b35; 
+        }
+        /* Paste the CSS code from the next section here */
+        /* Featured Vehicles */
+        .featured-vehicles {
+            padding: 4rem 0;
+        }
+
+        .vehicle-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+            
+            /* FIX: Use Flexbox to make cards equal height and stick the button to the bottom */
+            display: flex;
+            flex-direction: column;
+            height: 100%; 
+        }
+
+        /* Vehicle Image Container */
+        .vehicle-card .image {
+            height: 180px; /* Standardized image height for all cards */
+            position: relative;
+            overflow: hidden;
+        }
+
+        .vehicle-card .image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Ensures image covers the area without stretching */
+            display: block;
+        }
+
+        .vehicle-details {
+            padding: 1.5rem;
+            flex-grow: 1; /* Allows details section to expand, pushing the boost button down */
+        }
+
+        .vehicle-price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color); 
+            margin-bottom: 1rem;
+        }
+
+        .vehicle-meta {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 1rem;
+        }
+        .vehicle-meta i {
+            margin-right: 0.25rem;
+        }
+
+        .vehicle-actions {
+            display: flex;
+            gap: 1rem;
+        }
+
+        /* Button Styling for View Details and Contact */
+        .btn-view-more, .btn-contact {
+            flex: 1;
+            padding: 0.5rem;
+            border-radius: 5px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 0.9rem;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-view-more {
+            background-color: var(--primary-color); 
+            color: white;
+        }
+
+        .btn-contact {
+            background-color: #6c757d;
+            color: white;
+        }
+
+        /* Style for the 'Boost This Ad' button */
+        .boost-ad-btn {
+            display: block;
+            width: 100%;
+            padding: 0.75rem 0;
+            text-align: center;
+            background-color: #f8f9fa;
+            color: #666;
+            text-decoration: none;
+            font-size: 0.9rem;
+            border-top: 1px solid #eee;
+            transition: background-color 0.2s;
+        }
+
+        .boost-ad-btn:hover {
+            background-color: #e9ecef;
+            color: #333;
+        }
+
+        /* Pagination Styles */
+        .pagination-section {
+            display: flex;
+            justify-content: center;
+            padding-top: 1rem;
+        }
+
+        .pagination {
+            display: flex;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .pagination li a, .pagination li {
+            text-decoration: none;
+            color: #6c757d;
+            padding: 0.5rem 0.75rem;
+            margin: 0 0.25rem;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            display: block;
+        }
+
+        .pagination li.active a, .pagination li.active {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+            color: white;
+        }
+
+        /* Ad Space */
+        .ad-space {
+            background: linear-gradient(45deg, #ff6b35, #ff8c42);
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            color: white;
+            text-align: center;
+            margin-bottom: 2rem;
+        } 
+
+        .ad-space.ad-large {
+            background: none; 
+            padding: 0; 
+            margin-bottom: 0; 
+            margin-top: 2rem;
+            height: 650px;
+        }
+        
+        .ad-space.ad-large img {
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover;
+            border-radius: 10px; /* Match container border */
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid"> <section class="featured-vehicles">
+            <div class="container">
+                <h2 class="text-center mb-5">Featured Vehicles</h2>
+                <div class="row">
+                    <div class="col-lg-8"> 
+                        <div class="row">
+                            <div class="col-md-4 col-sm-6">
+                                <div class="vehicle-card">
+                                    <div class="image">
+                                        <img src="./04767c9beb65074303f5bc0b5203302e3589c.jpg" alt="Vehicle Image">
+                                    </div>
+                                    <div class="vehicle-details">
+                                        <h5>2022 Toyota Camry LE - Excellent Condition, Low Miles</h5>
+                                        <div class="vehicle-price">Rs 47,500,000</div>
+                                        <div class="vehicle-meta">
+                                            <i class="fas fa-calendar"></i> 2022 
+                                            <i class="fas fa-tachometer-alt ms-2"></i> 15,000 km 
+                                            <i class="fas fa-map-marker-alt ms-2"></i> Colombo
+                                        </div>
+                                        <div class="vehicle-actions">
+                                            <button class="btn-view-more">View Details</button>
+                                            <button class="btn-contact">Contact</button>
+                                        </div>
+                                    </div>
+                                    <a href="boost_listing_page.html" class="boost-ad-btn">
+                                        <i class="fas fa-rocket"></i> Boost This Ad
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-sm-6">
+                                <div class="vehicle-card">
+                                    <div class="image">
+                                        <img src="./e4c00137d67f6c51b920bf29b462d2bc5e01d64b.jpg" alt="Vehicle Image">
+                                    </div>
+                                    <div class="vehicle-details">
+                                        <h5>2022 Toyota Camry LE - Excellent Condition, Low Miles</h5>
+                                        <div class="vehicle-price">Rs 47,500,000</div>
+                                        <div class="vehicle-meta">
+                                            <i class="fas fa-calendar"></i> 2022 
+                                            <i class="fas fa-tachometer-alt ms-2"></i> 15,000 km 
+                                            <i class="fas fa-map-marker-alt ms-2"></i> Colombo
+                                        </div>
+                                        <div class="vehicle-actions">
+                                            <button class="btn-view-more">View Details</button>
+                                            <button class="btn-contact">Contact</button>
+                                        </div>
+                                    </div>
+                                    <a href="boost_listing_page.html" class="boost-ad-btn">
+                                        <i class="fas fa-rocket"></i> Boost This Ad
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-sm-6">
+                                <div class="vehicle-card">
+                                    <div class="image">
+                                        <img src="./12a721632e475d61fc9f2b9707d54dcf82944830.jpg" alt="Vehicle Image">
+                                    </div>
+                                    <div class="vehicle-details">
+                                        <h5>2022 Toyota Camry LE - Excellent Condition, Low Miles</h5>
+                                        <div class="vehicle-price">Rs 47,500,000</div>
+                                        <div class="vehicle-meta">
+                                            <i class="fas fa-calendar"></i> 2022 
+                                            <i class="fas fa-tachometer-alt ms-2"></i> 15,000 km 
+                                            <i class="fas fa-map-marker-alt ms-2"></i> Colombo
+                                        </div>
+                                        <div class="vehicle-actions">
+                                            <button class="btn-view-more">View Details</button>
+                                            <button class="btn-contact">Contact</button>
+                                        </div>
+                                    </div>
+                                     <a href="boost_listing_page.html" class="boost-ad-btn">
+                                        <i class="fas fa-rocket"></i> Boost This Ad
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-4 col-sm-6">
+                                <div class="vehicle-card">
+                                    <div class="image">
+                                        <img src="./3a0e79f69ccf01ddea80af960aaf355e26e3589c.jpg" alt="Vehicle Image">
+                                    </div>
+                                    <div class="vehicle-details">
+                                        <h5>2022 Toyota Camry LE - Excellent Condition, Low Miles</h5>
+                                        <div class="vehicle-price">Rs 47,500,000</div>
+                                        <div class="vehicle-meta">
+                                            <i class="fas fa-calendar"></i> 2022 
+                                            <i class="fas fa-tachometer-alt ms-2"></i> 15,000 km 
+                                            <i class="fas fa-map-marker-alt ms-2"></i> Colombo
+                                        </div>
+                                        <div class="vehicle-actions">
+                                            <button class="btn-view-more">View Details</button>
+                                            <button class="btn-contact">Contact</button>
+                                        </div>
+                                    </div>
+                                     <a href="boost_listing_page.html" class="boost-ad-btn">
+                                        <i class="fas fa-rocket"></i> Boost This Ad
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-sm-6">
+                                <div class="vehicle-card">
+                                    <div class="image">
+                                        <img src="./5e299a09d167f59f72855c200d413a74f93b0d06.jpg" alt="Vehicle Image">
+                                    </div>
+                                    <div class="vehicle-details">
+                                        <h5>2022 Toyota Camry LE - Excellent Condition, Low Miles</h5>
+                                        <div class="vehicle-price">Rs 47,500,000</div>
+                                        <div class="vehicle-meta">
+                                            <i class="fas fa-calendar"></i> 2022 
+                                            <i class="fas fa-tachometer-alt ms-2"></i> 15,000 km 
+                                            <i class="fas fa-map-marker-alt ms-2"></i> Colombo
+                                        </div>
+                                        <div class="vehicle-actions">
+                                            <button class="btn-view-more">View Details</button>
+                                            <button class="btn-contact">Contact</button>
+                                        </div>
+                                    </div>
+                                     <a href="boost_listing_page.html" class="boost-ad-btn">
+                                        <i class="fas fa-rocket"></i> Boost This Ad
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-sm-6">
+                                <div class="vehicle-card">
+                                    <div class="image">
+                                        <img src="./98740e87d9f324abc8729c656717017c4cccbba3.jpg" alt="Vehicle Image">
+                                    </div>
+                                    <div class="vehicle-details">
+                                        <h5>2022 Toyota Camry LE - Excellent Condition, Low Miles</h5>
+                                        <div class="vehicle-price">Rs 47,500,000</div>
+                                        <div class="vehicle-meta">
+                                            <i class="fas fa-calendar"></i> 2022 
+                                            <i class="fas fa-tachometer-alt ms-2"></i> 15,000 km 
+                                            <i class="fas fa-map-marker-alt ms-2"></i> Colombo
+                                        </div>
+                                        <div class="vehicle-actions">
+                                            <button class="btn-view-more">View Details</button>
+                                            <button class="btn-contact">Contact</button>
+                                        </div>
+                                    </div>
+                                     <a href="boost_listing_page.html" class="boost-ad-btn">
+                                        <i class="fas fa-rocket"></i> Boost This Ad
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pagination-section">
+                            <ul class="pagination">
+                                <li><a href="#"><i class="fas fa-chevron-left"></i></a></li>
+                                <li class="active"><a href="#">1</a></li>
+                                <li><a href="#">2</a></li>
+                                <li><a href="#">3</a></li>
+                                <li><a href="#">4</a></li>
+                                <li><a href="#">5</a></li>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="ad-space ad-small">
+                            <div>
+                                <h4>Advertise Here</h4>
+                                <p>Reach thousands of potential customers</p>
+                                <a href="advertise_with_us_page.html" class="btn btn-light">Request Ad Space</a>
+                            </div>
+                        </div>
+                        <div class="ad-space ad-large">
+                            <img src="./16cffc9f1aae7a941455eb5d7a1f6249a3a11b1d.png" alt="Ad Banner">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
